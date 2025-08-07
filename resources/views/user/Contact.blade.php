@@ -8,8 +8,9 @@
     <meta name="description" content="">
     <meta name="author" content="">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <title>Sixteen Clothing - Contact Page</title>
+    <title>GET MESCLE - Contact Page</title>
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -128,9 +129,10 @@ https://templatemo.com/tm-546-sixteen-clothing
 	3. Click "Share" and choose "Embed map" tab
 	4. Copy only URL and paste it within the src="" field below
 -->
-            <div id="map">
-              <iframe src="https://maps.google.com/maps?q=Av.+L%C3%BAcio+Costa,+Rio+de+Janeiro+-+RJ,+Brazil&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="330px" frameborder="0" style="border:0" allowfullscreen></iframe>
-            </div>
+<div id="map">
+  <iframe src="https://maps.google.com/maps?q=Casablanca,+Morocco&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="330px" frameborder="0" style="border:0" allowfullscreen></iframe>
+</div>
+
           </div>
           <div class="col-md-4">
             <div class="left-content">
@@ -239,20 +241,47 @@ https://templatemo.com/tm-546-sixteen-clothing
       </div>
     </div>
 
-    
-    <footer>
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="inner-content">
-              <p>Copyright &copy; 2020 Sixteen Clothing Co., Ltd.
-            
-            - Design: <a rel="nofollow noopener" href="https://templatemo.com" target="_blank">TemplateMo</a></p>
-            </div>
+    <div class="container-fluid" style="background: #0b0b0c; margin-bottom: -50px; color: #fff;">
+      <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5">
+          <div class="col mb-3 d-flex align-items-center justify-content-center">
+              <a href="/" class="d-flex align-items-center mb-3 link-dark text-decoration-none">
+                  <img src="muscle.png" alt="logo" width="120px"/>
+              </a>
           </div>
-        </div>
+  
+          <div class="col mb-3">
+  
+          </div>
+  
+          <div class="col mb-3">
+              <h5>Section</h5>
+              <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="{{ url('/') }}" class="nav-link p-0 text-light">Home</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/ourproduct') }}" class="nav-link p-0 text-light">Products</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/about') }}" class="nav-link p-0 text-light">About US</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/contact') }}" class="nav-link p-0 text-light">Contact US</a></li>
+                  <!-- Autres liens -->
+              </ul>
+          </div>
+  
+          <!-- Les autres sections de votre footer -->
+  
+      </footer>
+      <div class="footer d-flex flex-wrap justify-content-between align-items-center pb-3" style="margin-left: 7rem; margin-right: 7rem;">
+          <div class="col-md-4 d-flex align-items-center">
+              <span class="mb-3 mb-md-0 text-light">© 2025 GET MUSCLE </span>
+          </div>
+  
+          <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+            <li class="ms-3"><a href="#" class="text-light" style="font-size: 2rem;"><i class="fa-brands fa-youtube"></i></a></li>
+              <li class="ms-3"><a href="#" class="text-light" style="font-size: 2rem;"><i class="fa-brands fa-facebook"></i></a></li>
+              
+              <li class="ms-3"><a href="#" class="text-light" style="font-size: 2rem;"><i class="fa-brands fa-instagram"></i></a></li>
+              <!-- Autres liens -->
+          </ul>
       </div>
-    </footer>
+  </div>
+  
 
 
     <!-- Bootstrap core JavaScript -->

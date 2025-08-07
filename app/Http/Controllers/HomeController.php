@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 
 class HomeController extends Controller
-{
+{ 
     //
     public function redirect(){
 
@@ -87,11 +87,49 @@ public function showcart(){
    return view('user.showcart');
     
 }
-public function cart($id, $quantity = 1) {
+
+/*
+public function incrementQuantity(Request $request, $id)
+{
+    $cart = session()->get('cart');
+
+    if (isset($cart[$id])) {
+        $cart[$id]['quantity']++;
+        session()->put('cart', $cart);
+    }
+
+    return response()->json(['success' => true, 'quantity' => $cart[$id]['quantity'], 'message' => 'Quantity increased']);
+}
+
+public function decrementQuantity(Request $request, $id)
+{
+    $cart = session()->get('cart');
+
+    if (isset($cart[$id])) {
+        if ($cart[$id]['quantity'] > 1) {
+            $cart[$id]['quantity']--;
+            session()->put('cart', $cart);
+        }
+    }
+
+    return response()->json(['success' => true, 'quantity' => $cart[$id]['quantity'], 'message' => 'Quantity decreased']);
+}
+*/
+
+public function cart(Request $request,$id) {
+    
+      // Capture la quantité de la requête ou définir par défaut à 1
+      $quantity = $request->input('quantity', 1);
+    
+      // Vérifie que la quantité est un entier positif
+      if (!is_numeric($quantity) || $quantity <= 0) {
+          return response()->json(['message' => 'Quantité invalide.'], 422);
+      }
+  
 
     $product = Product::find($id);
     if(!$product) {
-        return response()->json(['message' => 'Produit introuvable.'],422);
+        return response()->json(['message' => 'Produit introuvable.'], 422);
     }
 
     $cart = session()->get('cart');
@@ -101,7 +139,7 @@ public function cart($id, $quantity = 1) {
         $cart = [
             $id => [
                 "name" => $product->name,
-                "quantity" =>$product-> $quantity, // Utilise la quantité passée en paramètre
+                "quantity" => $quantity, // Utilise la quantité définie par défaut
                 "price" => $product->price,
                 "photo" => $product->photo
             ]
@@ -109,32 +147,28 @@ public function cart($id, $quantity = 1) {
 
         session()->put('cart', $cart); // Met à jour le panier dans la session
         $cartCount = count(session('cart'));
-        return response()->json(['success' => true, 'message' => 'Produit ajouté au panier avec succès','cartCount' => $cartCount]);
-
-        //return redirect()->back()->with('success', 'Produit ajouté au panier avec succès!');
+        return response()->json(['success' => true, 'message' => 'Produit ajouté au panier avec succès', 'cartCount' => $cartCount]);
     }
 
     if(isset($cart[$id])) {
         // Si le produit est déjà dans le panier, augmentez la quantité
-        $cart[$id]['quantity'] += $quantity; // Ajoute la quantité passée en paramètre
+        $cart[$id]['quantity'] += $quantity; // Ajoute la quantité définie par défaut
     } else {
         // Si le produit n'est pas dans le panier, ajoutez-le
         $cart[$id] = [
             "name" => $product->name,
-            "quantity" => $product->$quantity, // Utilise la quantité passée en paramètre
+            "quantity" => $quantity, // Utilise la quantité définie par défaut
             "price" => $product->price,
             "photo" => $product->photo
         ];
     }
-    
+
     session()->put('cart', $cart); // Met à jour le panier dans la session
     $cartCount = count(session('cart'));
 
     return response()->json(['success' => true, 'message' => 'Produit ajouté au panier avec succès', 'cartCount' => $cartCount]);
-
-    //return redirect()->back()->with('success', 'Produit ajouté au panier avec succès!');
-
 }
+
 
 public function delete($id)
 {
@@ -174,6 +208,7 @@ public function confirmorder(Request $request) {
     $name = $user->name;
     $phone = $user->phone;
     $address = $user->address;
+    $email = $user->email;
     
     // Retrieve cart data from session
     $cart = $request->session()->get('cart');
@@ -190,6 +225,7 @@ public function confirmorder(Request $request) {
             $order->phone = $phone;
             $order->address = $address;
             $order->status = 'not delivered';
+            $order->email = $email;
             $order->save();
         }
 
@@ -221,7 +257,7 @@ public function remove(Request $request)
              session()->put('cart', $cart);
          }
 
-         session()->flash('success', 'Product removed successfully');
+         session()->flash('success','Product removed successfully');
      }
  }
 

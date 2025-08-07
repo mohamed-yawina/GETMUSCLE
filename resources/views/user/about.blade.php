@@ -8,8 +8,9 @@
     <meta name="description" content="">
     <meta name="author" content="">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <title>Sixteen Clothing - About Page</title>
+    <title>GET MESCLE</title>
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -123,13 +124,22 @@ https://templatemo.com/tm-546-sixteen-clothing
           </div>
           <div class="col-md-6">
             <div class="right-image">
-              <img src="assets/images/feature-image.jpg" alt="">
+              <img src="WHEY-PROTEINE.jpg" alt="">
             </div>
           </div>
           <div class="col-md-6">
             <div class="left-content">
               <h4>Who we are &amp; What we do?</h4>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed voluptate nihil eum consectetur similique? Consectetur, quod, incidunt, harum nisi dolores delectus reprehenderit voluptatem perferendis dicta dolorem non blanditiis ex fugiat. Lorem ipsum dolor sit amet, consectetur adipisicing elit.<br><br>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Et, consequuntur, modi mollitia corporis ipsa voluptate corrupti eum ratione ex ea praesentium quibusdam? Aut, in eum facere corrupti necessitatibus perspiciatis quis.</p>
+              <p>
+                Certainly! Here's a brief presentation of a store selling dietary supplements:
+                
+                Welcome to GET MUSCLE!
+                
+                At GET MUSCLE, we are dedicated to your well-being and health. We take pride in offering you a wide range of high-quality dietary supplements, designed to meet your specific nutritional needs.
+                
+                Whether you're an athlete looking to enhance your performance, a fitness enthusiast aiming to optimize your results, or simply someone wanting to maintain a balanced diet, we've got you covered.
+                
+                Our selection includes premium proteins, essential amino acids, vitamins, essential minerals, digestive health products, superfoods, beauty products, and much more. All our products are carefully sourced from reputable brands and adhere to the highest standards of quality and safety.</p>
               <ul class="social-icons">
                 <li><a href="#"><i class="fa fa-facebook"></i></a></li>
                 <li><a href="#"><i class="fa fa-twitter"></i></a></li>
@@ -154,7 +164,7 @@ https://templatemo.com/tm-546-sixteen-clothing
           <div class="col-md-4">
             <div class="team-member">
               <div class="thumb-container">
-                <img src="assets/images/team_01.jpg" alt="">
+                <img src="anonym.webp" alt="">
                 <div class="hover-effect">
                   <div class="hover-content">
                     <ul class="social-icons">
@@ -176,7 +186,7 @@ https://templatemo.com/tm-546-sixteen-clothing
           <div class="col-md-4">
             <div class="team-member">
               <div class="thumb-container">
-                <img src="assets/images/team_02.jpg" alt="">
+                <img src="anonym.webp" alt="">
                 <div class="hover-effect">
                   <div class="hover-content">
                     <ul class="social-icons">
@@ -198,7 +208,7 @@ https://templatemo.com/tm-546-sixteen-clothing
           <div class="col-md-4">
             <div class="team-member">
               <div class="thumb-container">
-                <img src="assets/images/team_03.jpg" alt="">
+                <img src="anonym.webp" alt="">
                 <div class="hover-effect">
                   <div class="hover-content">
                     <ul class="social-icons">
@@ -220,7 +230,7 @@ https://templatemo.com/tm-546-sixteen-clothing
           <div class="col-md-4">
             <div class="team-member">
               <div class="thumb-container">
-                <img src="assets/images/team_04.jpg" alt="">
+                <img src="anonym.webp" alt="">
                 <div class="hover-effect">
                   <div class="hover-content">
                     <ul class="social-icons">
@@ -242,7 +252,7 @@ https://templatemo.com/tm-546-sixteen-clothing
           <div class="col-md-4">
             <div class="team-member">
               <div class="thumb-container">
-                <img src="assets/images/team_05.jpg" alt="">
+                <img src="anonym.webp" alt="">
                 <div class="hover-effect">
                   <div class="hover-content">
                     <ul class="social-icons">
@@ -264,7 +274,7 @@ https://templatemo.com/tm-546-sixteen-clothing
           <div class="col-md-4">
             <div class="team-member">
               <div class="thumb-container">
-                <img src="assets/images/team_06.jpg" alt="">
+                <img src="anonym.webp" alt="">
                 <div class="hover-effect">
                   <div class="hover-content">
                     <ul class="social-icons">
@@ -309,7 +319,7 @@ https://templatemo.com/tm-546-sixteen-clothing
                 <i class="fa fa-gear"></i>
               </div>
               <div class="down-content">
-                <h4>Customer Relations</h4>
+                <h4>CEO</h4>
                 <p>Lorem ipsum dolor sit amet, consectetur an adipisicing elit. Itaque, corporis nulla at quia quaerat.</p>
                 <a href="#" class="filled-button">Details</a>
               </div>
@@ -337,7 +347,7 @@ https://templatemo.com/tm-546-sixteen-clothing
         <div class="row">
           <div class="col-md-12">
             <div class="section-heading">
-              <h2>Happy Partners</h2>
+              <h2>Partners</h2>
             </div>
           </div>
           <div class="col-md-12">
@@ -372,20 +382,32 @@ https://templatemo.com/tm-546-sixteen-clothing
     </div>
 
     
-    <footer>
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="inner-content">
-              <p>Copyright &copy; 2020 Sixteen Clothing Co., Ltd.
-            
-            - Design: <a rel="nofollow noopener" href="https://templatemo.com" target="_blank">TemplateMo</a></p>
-            </div>
+    <div class="container-fluid" style="background: #0b0b0c; margin-bottom: -50px; color: #fff;">
+      <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5">
+          <div class="col mb-3 d-flex align-items-center justify-content-center">
+              <a href="/" class="d-flex align-items-center mb-3 link-dark text-decoration-none">
+                  <img src="muscle.png" alt="logo" width="120px"/>
+              </a>
           </div>
-        </div>
-      </div>
-    </footer>
-
+  
+          <div class="col mb-3">
+  
+          </div>
+  
+          <div class="col mb-3">
+              <h5>Section</h5>
+              <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="{{ url('/') }}" class="nav-link p-0 text-light">Home</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/ourproduct') }}" class="nav-link p-0 text-light">Products</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/about') }}" class="nav-link p-0 text-light">About US</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/contact') }}" class="nav-link p-0 text-light">Contact US</a></li>
+                  <!-- Autres liens -->
+              </ul>
+          </div>
+  
+          <!-- Les autres sections de votre footer -->
+  
+      </footer>
 
     <!-- Bootstrap core JavaScript -->
     <script src="vendor/jquery/jquery.min.js"></script>

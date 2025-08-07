@@ -13,9 +13,9 @@
     @include('admin.navbar')
 
     <div class="container-fluid page-body-wrapper">
-        <h1>this is product page</h1>
-
-        <form action="{{ route('comment.create') }}" method="POST" enctype="multipart/form-data">
+        
+      <div class="col-md-8">
+        <form action="{{ route('ajouter.create') }}" method="POST" enctype="multipart/form-data">
             @csrf
             <div class="mb-3">
                 <label for="image" class="form-label">Image</label>
@@ -35,7 +35,7 @@
             </div>
             <button type="submit" class="btn btn-primary">Submit</button>
         </form>
-        
+      </div>
           </div>
 
     

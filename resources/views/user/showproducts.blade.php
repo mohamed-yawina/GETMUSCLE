@@ -8,8 +8,9 @@
     <meta name="description" content="">
     <meta name="author" content="">
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <title>Sixteen Clothing Products</title>
+    <title>GET MESCLE</title>
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -105,8 +106,8 @@ https://templatemo.com/tm-546-sixteen-clothing
         <div class="row">
           <div class="col-md-12">
             <div class="text-content">
-              <h4>new arrivals</h4>
-              <h2>sixteen products</h2>
+              <h4>our pruducts in</h4>
+              <h2>get muscle</h2>
             </div>
           </div>
         </div>
@@ -123,7 +124,7 @@ https://templatemo.com/tm-546-sixteen-clothing
                   <li class="active" data-filter="*">All Products</li>
                   <li data-filter=".des">Proteine</li>
                   <li data-filter=".dev">Masse gainer</li>
-                  <li data-filter=".gra">general</li>
+                  <li data-filter=".gra">Autre</li>
               </ul>
             </div>
           </div>
@@ -255,19 +256,32 @@ https://templatemo.com/tm-546-sixteen-clothing
     </div>
 
     
-    <footer>
-      <div class="container">
-        <div class="row">
-          <div class="col-md-12">
-            <div class="inner-content">
-              <p>Copyright &copy; 2020 Sixteen Clothing Co., Ltd.
-            
-            - Design: <a rel="nofollow noopener" href="https://templatemo.com" target="_blank">TemplateMo</a></p>
-            </div>
+    <div class="container-fluid" style="background: #0b0b0c; margin-bottom: -50px; color: #fff;">
+      <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5">
+          <div class="col mb-3 d-flex align-items-center justify-content-center">
+              <a href="/" class="d-flex align-items-center mb-3 link-dark text-decoration-none">
+                  <img src="muscle.png" alt="logo" width="120px"/>
+              </a>
           </div>
-        </div>
-      </div>
-    </footer>
+  
+          <div class="col mb-3">
+  
+          </div>
+  
+          <div class="col mb-3">
+              <h5>Section</h5>
+              <ul class="nav flex-column">
+                  <li class="nav-item mb-2"><a href="{{ url('/') }}" class="nav-link p-0 text-light">Home</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/ourproduct') }}" class="nav-link p-0 text-light">Products</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/about') }}" class="nav-link p-0 text-light">About US</a></li>
+                  <li class="nav-item mb-2"><a href="{{ url('/contact') }}" class="nav-link p-0 text-light">Contact US</a></li>
+                  <!-- Autres liens -->
+              </ul>
+          </div>
+  
+          <!-- Les autres sections de votre footer -->
+  
+      </footer>
 
 
     <!-- Bootstrap core JavaScript -->

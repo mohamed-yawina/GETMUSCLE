@@ -14,7 +14,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
 
-    <title>Sixteen Clothing HTML Template</title>
+    <title>GET MESCLE</title>
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -49,27 +49,28 @@ https://templatemo.com/tm-546-sixteen-clothing
     <header class="">
       <nav class="navbar navbar-expand-lg">
         <div class="container">
-           <img src="logom.png" alt="logo" width="100" height="50">
-          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
+            <a class="navbar-brand" href="/"><h2>get <em>muscle</em></h2></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
           <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto">
-              <li class="nav-item active">
-                <a class="nav-link" href="index.html">Home
+              <li class="nav-item">
+                <a class="nav-link" href="/">Home
                   <span class="sr-only">(current)</span>
                 </a>
               </li> 
               <li class="nav-item">
-                <a class="nav-link" href="products.html">Our Products</a>
+                <a class="nav-link" href="/ourproduct">Our Products</a>
               </li>
-              <li class="nav-item">
-                <a class="nav-link" href="about.html">About Us</a>
+              <li class="nav-item active">
+                <a class="nav-link" href="/about">About Us</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="/contact">Contact Us</a>
               </li>
 
+              
               <li class="nav-item">
                 @if (Route::has('login'))
                 <div class="sm:fixed sm:top-0 sm:right-0 p-6 text-right">
@@ -78,9 +79,9 @@ https://templatemo.com/tm-546-sixteen-clothing
                     <li class="nav-item">
                       <a class="nav-link" href="showcart">
                         <i class="fas fa-shopping-cart"></i>
-                        @if(session('cart') !== null)
-                        <span class="badge badge-pill badge-danger">{{ count(session('cart')) }}</span>
-                    @endif</a>
+                        @if (session()->has('cart') && is_array(session('cart')))
+                        <span class="badge badge-pill badge-danger" id="badge">{{ count(session('cart')) }}</span>
+                    @endif</span></a>
                     </li>
                       
                        <li> <a href="{{ url('/dashboard') }}" class="nav-link">dashboard
@@ -96,19 +97,12 @@ https://templatemo.com/tm-546-sixteen-clothing
                 </div>
             @endif
             </li>
-
-
             </ul>
           </div>
         </div>
       </nav>
-      @if(Session::has('message'))
-      <div class="alert alert-success">
-        <button type="button" class="close" data-dismiss="alert">x</button>
-        {{Session::get('message')}}
-      </div>
-      @endif
     </header>
+
 
     <!-- Page Content -->
     <!-- Banner Starts Here -->
@@ -173,14 +167,21 @@ https://templatemo.com/tm-546-sixteen-clothing
             
             @endforeach
             @endif
-           
-            <button type="submit" class="btn btn-success"  >Confirme order</button>
-         </form>
-          <h3>Total général : {{ $total }}</h3>
+      
         </tbody>
     </table>
-    
+    <h3>Total général : {{ $total }}</h3>
+    <button type="submit" class="btn btn-success"  >Confirme order</button>
+   
+
+
+           
+  </form>
   
+  <form action="{{ route('stripe.checkout') }}" method="POST">
+    @csrf
+    <button type="submit">Payer en ligne</button>
+</form>
             </div>
           </div>
         </div>

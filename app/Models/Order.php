@@ -15,7 +15,7 @@ class Order extends Model
         'quantity',
         'price',
         
-        'status ',
+        'status',
         'product_name',
         'email',
         

@@ -6,6 +6,11 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\CommentController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\StripeController;
+use App\Mail\MyEmail;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Auth;
+
 
 /*
 |--------------------------------------------------------------------------
@@ -64,9 +69,34 @@ Route::get('/updateview/{id}',[ProductController::class,'edit']);
 Route::get('/updatestatus/{id}',[AdminController::class,'updatestatus']);
 Route::delete('/remove-from-cart',[HomeController::class,'removeFromCart'])->name('cart.remove');
 Route::get('/orderlist',[AdminController::class,'showorder']);
+Route::get('/deleteorders/{id}',[AdminController::class,'destroy']);
 Route::get('/showcomment',[CommentController::class,'index']);
 //Route::post('/uploadproduct',[AdminController::class,'uploadproduct']);
 
-Route::post('/product/upload', [ProductController::class, 'store'])->name('ajouter.create');;
+Route::post('/product/upload', [ProductController::class, 'store'])->name('ajouter.create');
+
+
+Route::post('/checkout', [StripeController::class, 'checkout'])->name('stripe.checkout');
+
+
+Route::get('/checkout/success', [StripeController::class, 'success'])->name('checkout.success');
+Route::get('/checkout/cancel', [StripeController::class, 'cancel'])->name('checkout.cancel');
+
+
+Route::get('/emailP', function () {
+    $user = Auth::user();
+
+    if (!$user) {
+        return redirect()->route('login')->with('error', 'Veuillez vous connecter pour envoyer un email.');
+    }
+
+    $name = $user->name;
+    Mail::to($user->email)->send(new MyEmail($name));
+
+    return redirect('/redirect')->with('success', 'Email envoyé avec succès.');
+})->middleware('auth');
+
+
+
 
 require __DIR__.'/auth.php';
